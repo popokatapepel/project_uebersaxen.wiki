@@ -7,4 +7,4 @@ Welcome to the project_uebersaxen wiki!
 
 * [MVC-Model] (https://de.wikipedia.org/wiki/Model_View_Controller)
 
-* (https://developer.android.com/guide/components/fundamentals.html)
+* [Android App Architecture](https://developer.android.com/guide/components/fundamentals.html)
